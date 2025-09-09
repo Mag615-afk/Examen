@@ -18,7 +18,7 @@ class _TabsScreenState extends State<TabsScreen> {
     setState(() => cargandoDamas = true);
     try {
       await Future.delayed(const Duration(milliseconds: 500));
-      final texto = await rootBundle.loadString('assets/description/damas.txt');
+      final texto = await rootBundle.loadString('assets/description/dama.txt');
       setState(() {
         descripcionDamas = texto;
         cargandoDamas = false;
@@ -35,7 +35,7 @@ class _TabsScreenState extends State<TabsScreen> {
     setState(() => cargandoCaballeros = true);
     try {
       await Future.delayed(const Duration(milliseconds: 500));
-      final texto = await rootBundle.loadString('assets/description/caballeros.txt');
+      final texto = await rootBundle.loadString('assets/description/caballero.txt');
       setState(() {
         descripcionCaballeros = texto;
         cargandoCaballeros = false;
@@ -83,7 +83,7 @@ class _TabsScreenState extends State<TabsScreen> {
       child: Column(children: [
         const Text('Productos para Damas', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
         const SizedBox(height: 20),
-        Image.asset('assets/images/mujer.jpeg', width: 250, height: 250, fit: BoxFit.cover,
+        Image.asset('assets/images/mujer1.jpg', width: 250, height: 250, fit: BoxFit.cover,
           errorBuilder: (context, error, stackTrace) => Container(
             width: 250, height: 250, color: Colors.grey[200],
             child: const Column(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -114,7 +114,7 @@ class _TabsScreenState extends State<TabsScreen> {
       child: Column(children: [
         const Text('Productos para Caballeros', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
         const SizedBox(height: 20),
-        Image.asset('assets/images/varon.jpeg', width: 250, height: 250, fit: BoxFit.cover,
+        Image.asset('assets/images/varon1.jpeg', width: 250, height: 250, fit: BoxFit.cover,
           errorBuilder: (context, error, stackTrace) => Container(
             width: 250, height: 250, color: Colors.grey[200],
             child: const Column(mainAxisAlignment: MainAxisAlignment.center, children: [
